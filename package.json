@@ -1,0 +1,12 @@
+{
+  "devDependencies": {
+    "tailwindcss": "^3.4.9",
+    "vite": "^5.4.1"
+  },
+  "scripts": {
+    "start": "node init && tailwindcss -i ./src/css/input.css -o ./output/output.css --watch",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
+    "preview": "vite preview"
+  }
+}

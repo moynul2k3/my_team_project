@@ -1,6 +1,8 @@
-tailwind.config.js
-package.json
-package-lock.json
-src/css/
-node_modules/
+# tailwind.config.js
+# package.json
+# package-lock.json
+# src/css/
+# node_modules/
 
+config.bat
+node_modules
